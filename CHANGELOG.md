@@ -1,0 +1,9 @@
+# Changelog
+
+All notable changes to this bot project are recorded here.
+
+## 2026-03-01 13:20:48. UTC
+- Request: Build a Telegram bot called "Info & Tracker" focused on crypto market info, wallet tracking, and quick monitoring tools. GOAL Help users track prices, trends, news, and wallet activity easily from Telegram, with clear s…
+- Summary: Created a complete Telegram (grammY) project for Info & Tracker with all requested commands, MongoDB persistence, CoinGecko market data, optional CookMyBots AI summaries (fallbacks if missing), news digest with topic pr…
+- Files: .env.sample, DOCS.md, README.md, package.json, project.json, src/bot.js, src/commands/digest.js, src/commands/help.js, src/commands/loader.js, src/commands/market.js, src/commands/news.js, src/commands/portfolio.js, src/commands/price.js, src/commands/reset.j…
+

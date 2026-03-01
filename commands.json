@@ -1,0 +1,46 @@
+[
+  {
+    "name": "digest",
+    "file": "src/commands/digest.js"
+  },
+  {
+    "name": "help",
+    "file": "src/commands/help.js"
+  },
+  {
+    "name": "market",
+    "file": "src/commands/market.js"
+  },
+  {
+    "name": "news",
+    "file": "src/commands/news.js"
+  },
+  {
+    "name": "portfolio",
+    "file": "src/commands/portfolio.js"
+  },
+  {
+    "name": "price",
+    "file": "src/commands/price.js"
+  },
+  {
+    "name": "reset",
+    "file": "src/commands/reset.js"
+  },
+  {
+    "name": "start",
+    "file": "src/commands/start.js"
+  },
+  {
+    "name": "threshold",
+    "file": "src/commands/threshold.js"
+  },
+  {
+    "name": "topic",
+    "file": "src/commands/topic.js"
+  },
+  {
+    "name": "watch",
+    "file": "src/commands/watch.js"
+  }
+]
